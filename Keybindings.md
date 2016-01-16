@@ -20,7 +20,7 @@ Events handlers can be register by calling the ```keypressService.registerComman
 ``` js
 keypressService.registerCommandHandler(‘global:new-connection', function() {
     navUtils.showConnections();
- });
+});
 ```
 
 ## Global Events
@@ -32,5 +32,5 @@ Ex.
 ``` js
 keypressService.registerCommandHandler(‘global:new-connection', function() {
     navUtils.showConnections();
- });
+});
 ```
