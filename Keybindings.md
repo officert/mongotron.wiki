@@ -19,7 +19,7 @@ This specifies that in the ```mongotron-workspace``` context, when the keys ```c
 Events handlers can be register by calling the ```keypressService.registerCommandHandler()``` method.
 
 ``` js
-keypressService.registerCommandHandler("global:new-connection", function() {
+keypressService.registerCommandHandler("connection-manager:new-connection", function() {
     navUtils.showConnections();
 });
 ```
@@ -36,6 +36,3 @@ keypressService.registerCommandHandler("global:new-connection", function() {
     navUtils.showConnections();
 });
 ```
-
-## Overriding keybindings in different contexts
-
