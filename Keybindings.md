@@ -15,6 +15,7 @@ Keybindings work very similarly to Atom's keybindings. Each object contains the 
 This specifies that in the ```mongotron-workspace``` context, when the keys ```cmd-shift-n``` are pressed open the connection manager to the new connection screen.
 
 ## Registering Event Handlers
+
 Events handlers can be register by calling the ```keypressService.registerCommandHandler()``` method.
 
 ``` js
@@ -24,6 +25,7 @@ keypressService.registerCommandHandler("global:new-connection", function() {
 ```
 
 ## Global Events
+
 Keypress events can also be global, in which case their handlers will always called.
 Use the namespace ‘global’ to register an event in the global namespace.
 
@@ -34,3 +36,6 @@ keypressService.registerCommandHandler("global:new-connection", function() {
     navUtils.showConnections();
 });
 ```
+
+## Overriding keybindings in different contexts
+
