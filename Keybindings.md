@@ -18,7 +18,7 @@ This specifies that in the ```mongotron-workspace``` context, when the keys ```c
 Events handlers can be register by calling the ```keypressService.registerCommandHandler()``` method.
 
 ``` js
-keypressService.registerCommandHandler(‘global:new-connection', function() {
+keypressService.registerCommandHandler("global:new-connection", function() {
     navUtils.showConnections();
 });
 ```
@@ -30,7 +30,7 @@ Use the namespace ‘global’ to register an event in the global namespace.
 Ex. 
 
 ``` js
-keypressService.registerCommandHandler(‘global:new-connection', function() {
+keypressService.registerCommandHandler("global:new-connection", function() {
     navUtils.showConnections();
 });
 ```
