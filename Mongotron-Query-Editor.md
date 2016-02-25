@@ -16,3 +16,6 @@ would result in
 "Hello World"
 ```
 
+## Mongo Queries
+
+Using the [Esprima JS](https://github.com/jquery/esprima) library we are able to parse the Javascript and determine if a Mongo query is being run. In which case we'll convert the results into Key Value pairs, and property types, etc...
